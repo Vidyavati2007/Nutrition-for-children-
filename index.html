@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An educational nutrition awareness dashboard for Anganwadi caregivers and families.">
+  <title>Poshan Saathi | Anganwadi Nutrition Awareness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="Poshan Saathi home">
+        <span class="brand-mark">🌱</span>
+        <span><b>Poshan Saathi</b><small>Anganwadi Nutrition</small></span>
+      </a>
+      <div class="side-label" data-en="MENU" data-kn="ಮೆನು">MENU</div>
+      <nav class="nav">
+        <a class="nav-link active" href="#home"><span>⌂</span><span data-en="Overview" data-kn="ಅವಲೋಕನ">Overview</span></a>
+        <a class="nav-link" href="#age"><span>👶</span><span data-en="Age-wise guide" data-kn="ವಯಸ್ಸಿನ ಮಾರ್ಗದರ್ಶಿ">Age-wise guide</span></a>
+        <a class="nav-link" href="#food"><span>🥗</span><span data-en="Food & nutrients" data-kn="ಆಹಾರ ಮತ್ತು ಪೋಷಕಾಂಶಗಳು">Food & nutrients</span></a>
+        <a class="nav-link" href="#meals"><span>🍲</span><span data-en="Meal awareness" data-kn="ಊಟದ ಅರಿವು">Meal awareness</span></a>
+        <a class="nav-link" href="#resources"><span>📚</span><span data-en="Learning resources" data-kn="ಕಲಿಕಾ ಸಂಪನ್ಮೂಲಗಳು">Learning resources</span></a>
+        <a class="nav-link" href="#help"><span>🤝</span><span data-en="Get support" data-kn="ಸಹಾಯ ಪಡೆಯಿರಿ">Get support</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="leaf-card"><span>💚</span><b data-en="Small steps, healthier futures." data-kn="ಸಣ್ಣ ಹೆಜ್ಜೆಗಳು, ಆರೋಗ್ಯಕರ ಭವಿಷ್ಯ.">Small steps, healthier futures.</b><p data-en="Good food, care and growth go hand in hand." data-kn="ಉತ್ತಮ ಆಹಾರ, ಆರೈಕೆ ಮತ್ತು ಬೆಳವಣಿಗೆ ಒಂದಕ್ಕೊಂದು ಸಂಬಂಧಿಸಿದವು.">Good food, care and growth go hand in hand.</p></div>
+        <small class="version">Educational project · Demo</small>
+      </div>
+    </aside>
+
+    <main class="main-content" id="home">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+        <div><div class="eyebrow" data-en="COMMUNITY HEALTH • CHILD WELL-BEING" data-kn="ಸಮುದಾಯ ಆರೋಗ್ಯ • ಮಕ್ಕಳ ಕ್ಷೇಮ">COMMUNITY HEALTH • CHILD WELL-BEING</div><h1 data-en="Diet & Nutrition Awareness" data-kn="ಆಹಾರ ಮತ್ತು ಪೋಷಣೆಯ ಅರಿವು">Diet & Nutrition Awareness</h1></div>
+        <div class="top-actions">
+          <span class="today-pill">🌼 <span data-en="Care starts here" data-kn="ಆರೈಕೆ ಇಲ್ಲಿ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ">Care starts here</span></span>
+          <select id="language" aria-label="Choose language"><option value="en">English</option><option value="kn">ಕನ್ನಡ</option></select>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="tag" data-en="WELCOME TO POSHAN SAATHI" data-kn="ಪೋಷಣ್ ಸಾಥಿಗೆ ಸ್ವಾಗತ">WELCOME TO POSHAN SAATHI</span>
+          <h2 data-en="Nourish today.<br>Build a brighter tomorrow." data-kn="ಇಂದು ಪೋಷಿಸಿ.<br>ಉಜ್ವಲ ನಾಳೆಯನ್ನು ನಿರ್ಮಿಸಿ.">Nourish today.<br>Build a brighter tomorrow.</h2>
+          <p data-en="A simple learning space for Anganwadi workers, caregivers and families to explore child nutrition, balanced meals and healthy habits." data-kn="ಅಂಗನವಾಡಿ ಕಾರ್ಯಕರ್ತರು, ಆರೈಕೆದಾರರು ಮತ್ತು ಕುಟುಂಬಗಳು ಮಕ್ಕಳ ಪೋಷಣೆ, ಸಮತೋಲಿತ ಆಹಾರ ಮತ್ತು ಆರೋಗ್ಯಕರ ಅಭ್ಯಾಸಗಳನ್ನು ತಿಳಿಯಲು ಸರಳ ಕಲಿಕಾ ವೇದಿಕೆ.">A simple learning space for Anganwadi workers, caregivers and families to explore child nutrition, balanced meals and healthy habits.</p>
+          <a class="primary-btn" href="#age" data-en="Explore the guide →" data-kn="ಮಾರ್ಗದರ್ಶಿ ನೋಡಿ →">Explore the guide →</a>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="plate">🥦🥕🍌<br>🥚🥣🍚</div><div class="art-caption">Eat • Learn • Grow</div><span class="spark s1">✦</span><span class="spark s2">✿</span></div>
+      </section>
+
+      <section class="stats-grid" aria-label="Project highlights">
+        <article class="stat-card"><div class="stat-icon peach">👶</div><div><strong>0–6</strong><span data-en="Years: early childhood focus" data-kn="ವರ್ಷಗಳು: ಆರಂಭಿಕ ಬಾಲ್ಯದ ಗಮನ">Years: early childhood focus</span></div></article>
+        <article class="stat-card"><div class="stat-icon mint">🥗</div><div><strong>5</strong><span data-en="Food groups to learn about" data-kn="ತಿಳಿಯಬೇಕಾದ ಆಹಾರ ಗುಂಪುಗಳು">Food groups to learn about</span></div></article>
+        <article class="stat-card"><div class="stat-icon lilac">📖</div><div><strong>4</strong><span data-en="Learning modules" data-kn="ಕಲಿಕಾ ವಿಭಾಗಗಳು">Learning modules</span></div></article>
+        <article class="stat-card"><div class="stat-icon yellow">🤝</div><div><strong>1</strong><span data-en="Community, working together" data-kn="ಒಟ್ಟಾಗಿ ಕೆಲಸ ಮಾಡುವ ಸಮುದಾಯ">Community, working together</span></div></article>
+      </section>
+
+      <section class="section" id="age">
+        <div class="section-heading"><div><span class="eyebrow">MODULE 01</span><h2 data-en="Age-group information" data-kn="ವಯಸ್ಸಿನ ಮಾಹಿತಿ">Age-group information</h2><p data-en="Explore broad nutrition and care topics by age. Select an age range to view learning points." data-kn="ವಯಸ್ಸಿನ ಆಧಾರದ ಮೇಲೆ ಪೋಷಣೆ ಮತ್ತು ಆರೈಕೆಯ ವಿಷಯಗಳನ್ನು ತಿಳಿಯಿರಿ. ಕಲಿಕಾ ಅಂಶಗಳನ್ನು ನೋಡಲು ವಯಸ್ಸಿನ ಗುಂಪನ್ನು ಆಯ್ಕೆಮಾಡಿ.">Explore broad nutrition and care topics by age. Select an age range to view learning points.</p></div></div>
+        <div class="age-layout">
+          <div class="age-tabs" role="tablist" aria-label="Age groups">
+            <button class="age-tab selected" data-age="0-6" data-en="Birth–6 months" data-kn="ಜನನ–6 ತಿಂಗಳು">Birth–6 months</button>
+            <button class="age-tab" data-age="6-24" data-en="6–24 months" data-kn="6–24 ತಿಂಗಳು">6–24 months</button>
+            <button class="age-tab" data-age="2-3" data-en="2–3 years" data-kn="2–3 ವರ್ಷ">2–3 years</button>
+            <button class="age-tab" data-age="3-6" data-en="3–6 years" data-kn="3–6 ವರ್ಷ">3–6 years</button>
+          </div>
+          <article class="age-detail" aria-live="polite"><div class="age-emoji" id="ageEmoji">🍼</div><div><span class="tag" id="ageLabel">BIRTH TO 6 MONTHS</span><h3 id="ageTitle">Focus on feeding and responsive care</h3><p id="ageText">Learn about the importance of breastfeeding, feeding cues, hygiene and regular health check-ups. Seek guidance from an ASHA/ANM or Anganwadi worker for individual concerns.</p><ul id="ageList"><li>Encourage and support exclusive breastfeeding for the first 6 months, as recommended by health authorities.</li><li>Notice the baby's hunger and fullness cues.</li><li>Keep feeding practices and utensils hygienic.</li></ul></div></article>
+        </div>
+      </section>
+
+      <section class="section" id="food">
+        <div class="section-heading"><div><span class="eyebrow">MODULE 02</span><h2 data-en="Food & nutrients" data-kn="ಆಹಾರ ಮತ್ತು ಪೋಷಕಾಂಶಗಳು">Food & nutrients</h2><p data-en="A balanced diet includes variety. Tap a card to learn what each food group contributes." data-kn="ಸಮತೋಲಿತ ಆಹಾರದಲ್ಲಿ ವೈವಿಧ್ಯತೆ ಮುಖ್ಯ. ಪ್ರತಿ ಆಹಾರ ಗುಂಪಿನ ಬಗ್ಗೆ ತಿಳಿಯಲು ಕಾರ್ಡ್ ಆಯ್ಕೆಮಾಡಿ.">A balanced diet includes variety. Tap a card to learn what each food group contributes.</p></div></div>
+        <div class="food-grid">
+          <button class="food-card" data-food="grains"><span class="food-emoji">🌾</span><b data-en="Grains & millets" data-kn="ಧಾನ್ಯಗಳು ಮತ್ತು ಸಿರಿಧಾನ್ಯಗಳು">Grains & millets</b><small data-en="Rice, ragi, wheat, jowar" data-kn="ಅಕ್ಕಿ, ರಾಗಿ, ಗೋಧಿ, ಜೋಳ">Rice, ragi, wheat, jowar</small></button>
+          <button class="food-card" data-food="pulses"><span class="food-emoji">🫘</span><b data-en="Pulses & proteins" data-kn="ಬೇಳೆ ಮತ್ತು ಪ್ರೋಟೀನ್">Pulses & proteins</b><small data-en="Dal, beans, peas, egg" data-kn="ಬೇಳೆ, ಕಾಳುಗಳು, ಬಟಾಣಿ, ಮೊಟ್ಟೆ">Dal, beans, peas, egg</small></button>
+          <button class="food-card" data-food="vegetables"><span class="food-emoji">🥬</span><b data-en="Vegetables" data-kn="ತರಕಾರಿಗಳು">Vegetables</b><small data-en="Leafy and seasonal vegetables" data-kn="ಸೊಪ್ಪು ಮತ್ತು ಕಾಲೋಚಿತ ತರಕಾರಿಗಳು">Leafy and seasonal vegetables</small></button>
+          <button class="food-card" data-food="fruits"><span class="food-emoji">🍊</span><b data-en="Fruits" data-kn="ಹಣ್ಣುಗಳು">Fruits</b><small data-en="Banana, guava, papaya" data-kn="ಬಾಳೆಹಣ್ಣು, ಪೇರಳೆ, ಪಪ್ಪಾಯಿ">Banana, guava, papaya</small></button>
+          <button class="food-card" data-food="dairy"><span class="food-emoji">🥛</span><b data-en="Milk & alternatives" data-kn="ಹಾಲು ಮತ್ತು ಪರ್ಯಾಯಗಳು">Milk & alternatives</b><small data-en="Milk, curd and suitable alternatives" data-kn="ಹಾಲು, ಮೊಸರು ಮತ್ತು ಸೂಕ್ತ ಪರ್ಯಾಯಗಳು">Milk, curd and suitable alternatives</small></button>
+        </div>
+        <div class="food-info" id="foodInfo"><span>💡</span><p data-en="Choose a food group above to see examples and learning notes." data-kn="ಉದಾಹರಣೆಗಳು ಮತ್ತು ಕಲಿಕಾ ಟಿಪ್ಪಣಿಗಳನ್ನು ನೋಡಲು ಮೇಲಿನ ಆಹಾರ ಗುಂಪನ್ನು ಆಯ್ಕೆಮಾಡಿ.">Choose a food group above to see examples and learning notes.</p></div>
+      </section>
+
+      <section class="section" id="meals">
+        <div class="section-heading"><div><span class="eyebrow">MODULE 03</span><h2 data-en="Meal awareness" data-kn="ಊಟದ ಅರಿವು">Meal awareness</h2><p data-en="Use this simple checklist to discuss variety, hygiene and safe feeding with families." data-kn="ಕುಟುಂಬಗಳೊಂದಿಗೆ ಆಹಾರ ವೈವಿಧ್ಯತೆ, ಸ್ವಚ್ಛತೆ ಮತ್ತು ಸುರಕ್ಷಿತ ಆಹಾರದ ಬಗ್ಗೆ ಚರ್ಚಿಸಲು ಈ ಸರಳ ಪಟ್ಟಿಯನ್ನು ಬಳಸಿ.">Use this simple checklist to discuss variety, hygiene and safe feeding with families.</p></div></div>
+        <div class="meal-layout">
+          <div class="meal-illustration"><div class="meal-plate">🍚<span>🥕</span><span>🥬</span><span>🫘</span></div><h3 data-en="A varied plate" data-kn="ವೈವಿಧ್ಯಮಯ ತಟ್ಟೆ">A varied plate</h3><p data-en="Include different food groups across the day, based on the child's age and local guidance." data-kn="ಮಗುವಿನ ವಯಸ್ಸು ಮತ್ತು ಸ್ಥಳೀಯ ಮಾರ್ಗದರ್ಶನದ ಆಧಾರದ ಮೇಲೆ ದಿನವಿಡೀ ವಿವಿಧ ಆಹಾರ ಗುಂಪುಗಳನ್ನು ಸೇರಿಸಿ.">Include different food groups across the day, based on the child's age and local guidance.</p></div>
+          <div class="checklist-card"><h3 data-en="Healthy meal checklist" data-kn="ಆರೋಗ್ಯಕರ ಊಟದ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ">Healthy meal checklist</h3><p data-en="Tick each point during your family discussion." data-kn="ಕುಟುಂಬದ ಚರ್ಚೆಯ ವೇಳೆ ಪ್ರತಿ ಅಂಶಕ್ಕೆ ಗುರುತು ಹಾಕಿ.">Tick each point during your family discussion.</p>
+            <label><input type="checkbox"> <span data-en="Offer a variety of locally available foods." data-kn="ಸ್ಥಳೀಯವಾಗಿ ಲಭ್ಯವಿರುವ ವಿವಿಧ ಆಹಾರಗಳನ್ನು ನೀಡಿ.">Offer a variety of locally available foods.</span></label>
+            <label><input type="checkbox"> <span data-en="Wash hands with soap before preparing and eating food." data-kn="ಆಹಾರ ತಯಾರಿಸುವ ಮತ್ತು ತಿನ್ನುವ ಮೊದಲು ಸಾಬೂನಿನಿಂದ ಕೈ ತೊಳೆಯಿರಿ.">Wash hands with soap before preparing and eating food.</span></label>
+            <label><input type="checkbox"> <span data-en="Use clean water and clean utensils." data-kn="ಶುದ್ಧ ನೀರು ಮತ್ತು ಸ್ವಚ್ಛ ಪಾತ್ರೆಗಳನ್ನು ಬಳಸಿ.">Use clean water and clean utensils.</span></label>
+            <label><input type="checkbox"> <span data-en="Prepare food in an age-appropriate texture and size." data-kn="ವಯಸ್ಸಿಗೆ ತಕ್ಕ ಮೃದುವಾದ ರೂಪ ಮತ್ತು ಗಾತ್ರದಲ್ಲಿ ಆಹಾರ ತಯಾರಿಸಿ.">Prepare food in an age-appropriate texture and size.</span></label>
+            <label><input type="checkbox"> <span data-en="Sit with the child and encourage patient, responsive feeding." data-kn="ಮಗುವಿನೊಂದಿಗೆ ಕುಳಿತು ತಾಳ್ಮೆಯಿಂದ ಆಹಾರ ತಿನ್ನಲು ಪ್ರೋತ್ಸಾಹಿಸಿ.">Sit with the child and encourage patient, responsive feeding.</span></label>
+            <label><input type="checkbox"> <span data-en="Follow advice from the Anganwadi/health worker for individual needs." data-kn="ವೈಯಕ್ತಿಕ ಅಗತ್ಯಗಳಿಗೆ ಅಂಗನವಾಡಿ/ಆರೋಗ್ಯ ಕಾರ್ಯಕರ್ತರ ಸಲಹೆ ಅನುಸರಿಸಿ.">Follow advice from the Anganwadi/health worker for individual needs.</span></label>
+            <div class="check-progress"><span id="checkCount">0 of 6 completed</span><div class="progress"><i id="progressBar"></i></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="resources">
+        <div class="section-heading"><div><span class="eyebrow">MODULE 04</span><h2 data-en="Learning resources" data-kn="ಕಲಿಕಾ ಸಂಪನ್ಮೂಲಗಳು">Learning resources</h2><p data-en="Use trusted public-health sources and local services for accurate, updated advice." data-kn="ನಿಖರ ಮತ್ತು ನವೀಕರಿಸಿದ ಸಲಹೆಗಾಗಿ ವಿಶ್ವಾಸಾರ್ಹ ಸಾರ್ವಜನಿಕ ಆರೋಗ್ಯ ಮೂಲಗಳು ಮತ್ತು ಸ್ಥಳೀಯ ಸೇವೆಗಳನ್ನು ಬಳಸಿ.">Use trusted public-health sources and local services for accurate, updated advice.</p></div></div>
+        <div class="resource-grid">
+          <article class="resource-card"><span class="resource-icon">🏛️</span><div><b data-en="Ministry of Women & Child Development" data-kn="ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ">Ministry of Women & Child Development</b><p data-en="Information about child development and nutrition programmes." data-kn="ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಮತ್ತು ಪೋಷಣಾ ಕಾರ್ಯಕ್ರಮಗಳ ಮಾಹಿತಿ.">Information about child development and nutrition programmes.</p><a href="https://wcd.gov.in/" target="_blank" rel="noopener">Visit official website ↗</a></div></article>
+          <article class="resource-card"><span class="resource-icon">🥦</span><div><b data-en="ICMR–National Institute of Nutrition" data-kn="ICMR–ರಾಷ್ಟ್ರೀಯ ಪೋಷಣಾ ಸಂಸ್ಥೆ">ICMR–National Institute of Nutrition</b><p data-en="Dietary guidance and nutrition education resources." data-kn="ಆಹಾರ ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ಪೋಷಣಾ ಶಿಕ್ಷಣ ಸಂಪನ್ಮೂಲಗಳು.">Dietary guidance and nutrition education resources.</p><a href="https://www.nin.res.in/" target="_blank" rel="noopener">Visit official website ↗</a></div></article>
+          <article class="resource-card"><span class="resource-icon">🌍</span><div><b data-en="UNICEF India – Nutrition" data-kn="ಯುನಿಸೆಫ್ ಇಂಡಿಯಾ – ಪೋಷಣೆ">UNICEF India – Nutrition</b><p data-en="Public information on child nutrition and healthy development." data-kn="ಮಕ್ಕಳ ಪೋಷಣೆ ಮತ್ತು ಆರೋಗ್ಯಕರ ಬೆಳವಣಿಗೆಯ ಸಾರ್ವಜನಿಕ ಮಾಹಿತಿ.">Public information on child nutrition and healthy development.</p><a href="https://www.unicef.org/india/what-we-do/nutrition" target="_blank" rel="noopener">Visit resource ↗</a></div></article>
+        </div>
+      </section>
+
+      <section class="support-banner" id="help"><div class="support-icon">💬</div><div><span class="eyebrow" data-en="NEED GUIDANCE?" data-kn="ಮಾರ್ಗದರ್ಶನ ಬೇಕೇ?">NEED GUIDANCE?</span><h2 data-en="Every child is unique." data-kn="ಪ್ರತಿ ಮಗುವೂ ವಿಭಿನ್ನ.">Every child is unique.</h2><p data-en="For a child's growth, feeding difficulty, illness or special dietary needs, speak with your Anganwadi worker, ASHA, ANM or qualified health professional." data-kn="ಮಗುವಿನ ಬೆಳವಣಿಗೆ, ಆಹಾರ ತಿನ್ನುವ ತೊಂದರೆ, ಅನಾರೋಗ್ಯ ಅಥವಾ ವಿಶೇಷ ಆಹಾರದ ಅಗತ್ಯಗಳಿಗಾಗಿ ಅಂಗನವಾಡಿ ಕಾರ್ಯಕರ್ತೆ, ಆಶಾ, ಎಎನ್‌ಎಂ ಅಥವಾ ಅರ್ಹ ಆರೋಗ್ಯ ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ.">For a child's growth, feeding difficulty, illness or special dietary needs, speak with your Anganwadi worker, ASHA, ANM or qualified health professional.</p></div><a href="https://wcd.gov.in/" target="_blank" rel="noopener" class="secondary-btn" data-en="Know more ↗" data-kn="ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ ↗">Know more ↗</a></section>
+
+      <footer><div class="brand-mini">🌱 <b>Poshan Saathi</b></div><p data-en="A student-created educational demonstration. Not a medical diagnosis or personalised diet plan." data-kn="ವಿದ್ಯಾರ್ಥಿಗಳಿಂದ ರಚಿಸಲಾದ ಶೈಕ್ಷಣಿಕ ಮಾದರಿ. ಇದು ವೈದ್ಯಕೀಯ ರೋಗನಿರ್ಣಯ ಅಥವಾ ವೈಯಕ್ತಿಕ ಆಹಾರ ಯೋಜನೆ ಅಲ್ಲ.">A student-created educational demonstration. Not a medical diagnosis or personalised diet plan.</p><small>© 2026 Poshan Saathi · <span data-en="Learn • Share • Support" data-kn="ಕಲಿ • ಹಂಚಿಕೊಳ್ಳಿ • ಬೆಂಬಲಿಸಿ">Learn • Share • Support</span></small></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
